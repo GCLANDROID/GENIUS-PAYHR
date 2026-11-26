@@ -497,6 +497,29 @@
                             android:textColor="@color/textcolor1"
                             android:textSize="8sp"></TextView>
 
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content">
+                            <LinearLayout
+                                android:layout_width="10dp"
+                                android:layout_height="10dp"
+                                android:layout_margin="4dp"
+                                android:elevation="1dp"
+                                android:background="@drawable/tour_palette"
+                                android:layout_gravity="center">
+
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:layout_marginRight="5dp"
+                            android:text="Tour"
+                            android:textColor="@color/textcolor1"
+                            android:textSize="8sp"/>
+
 
 
                     </LinearLayout>
