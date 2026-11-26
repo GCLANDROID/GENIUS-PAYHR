@@ -377,6 +377,11 @@ public class AttendanceCalenderDashboardActivity extends AppCompatActivity imple
         wowproperty.dateTextViewResource = R.id.text_view;
         descHashMap.put("WOW", wowproperty);
 
+        Property tourCurrent = new Property();
+        tourCurrent.layoutResource = R.layout.tour_view;
+        tourCurrent.dateTextViewResource = R.id.text_view;
+        descHashMap.put("T", tourCurrent);
+
         Property current = new Property();
         current.layoutResource = R.layout.current_view;
         current.dateTextViewResource = R.id.text_view;
@@ -503,6 +508,13 @@ public class AttendanceCalenderDashboardActivity extends AppCompatActivity imple
                     lnStatus.setVisibility(View.VISIBLE);
                     lnStatus.setBackgroundTintList(ColorStateList.valueOf(Color.parseColor("#05A761")));
                     tvDetails.setText(date + " : " + PunchTiming + " -Week off Work date");
+                    tvDetails.setTextColor(Color.parseColor("#F2FFFFFF"));
+                    tvOK.setTextColor(Color.parseColor("#F2FFFFFF"));
+                } else if (Status.equalsIgnoreCase("T")) {
+                    lnStatus.setVisibility(View.VISIBLE);
+                    lnStatus.setBackgroundTintList(null);
+                    lnStatus.setBackgroundResource(R.drawable.tour_palette);
+                    tvDetails.setText(date + " : " + PunchTiming + " - Tour");
                     tvDetails.setTextColor(Color.parseColor("#F2FFFFFF"));
                     tvOK.setTextColor(Color.parseColor("#F2FFFFFF"));
                 } else {
